@@ -20,7 +20,8 @@ jobs:
             -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVjbnZtenhxZ2xyaXBnYWxnb3JhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTIzNDYzNTUsImV4cCI6MjEwNzkyMjM1NX0.1XsxX4p5agznK2pNaLRoB2Wz7Xsj-fK6ktYxE8yUac8" \
             -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVjbnZtenhxZ2xyaXBnYWxnb3JhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTIzNDYzNTUsImV4cCI6MjEwNzkyMjM1NX0.1XsxX4p5agznK2pNaLRoB2Wz7Xsj-fK6ktYxE8yUac8"
           echo
-            manter-ativo:
+
+  manter-ativo:
     if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
     permissions:
